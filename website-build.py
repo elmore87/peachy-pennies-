@@ -6,7 +6,7 @@ Edit the text below, then run: python3 website-build.py (from this folder)
 from pathlib import Path
 
 OUT = Path(__file__).parent
-CONTACT = "support@elmore87.co.uk"   # the address shown on every page
+CONTACT = "dan@elmore87.co.uk"   # the address shown on every page
 UPDATED = "16 December 2026"
 APP_STORE_URL = ""                    # fill in once the app is live
 
