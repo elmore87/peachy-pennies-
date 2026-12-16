@@ -1,0 +1,8 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><title>Art relay</title></head><body><p id="s">Loading…</p>
+<script>
+// Temporary helper: hands the header and search art to the App Store Connect tab that opened it.
+const BASE='https://raw.githubusercontent.com/elmore87/peachy-pennies-/appstore-assets/';
+const FILES=['peachy-header-3840x1646.png','peachy-search-3840x2560.png'];
+(async()=>{const out=[];for(const f of FILES){const r=await fetch(BASE+f);out.push({name:f,buf:await r.arrayBuffer()});}
+window.opener.postMessage({peachyShots:out},'https://appstoreconnect.apple.com');document.getElementById('s').textContent='Sent. You can close this tab.';})();
+</script></body></html>
